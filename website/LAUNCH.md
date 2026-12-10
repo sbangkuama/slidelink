@@ -39,15 +39,21 @@ cd website
 
 ## 3. Still open
 
-- [x] Site source is on GitHub (`sbangkuama/slidelink`, commit `7ce2260`).
+- [x] Site source is on GitHub (`sbangkuama/slidelink`, commits `7ce2260`,
+      `a5e94f3`, `09d6ba2`).
 - [x] Contact and privacy links point at the GitHub issue tracker instead of
       the `slidelink.app` mailboxes, which do not exist yet. Swap them back to
       `mailto:` once a domain and mailbox are set up.
-- [ ] Purchase a domain, then replace `https://slidelink.sbangkuama.workers.dev`
-      in `public/index.html`, `public/docs/index.html`, `public/robots.txt`,
-      `public/sitemap.xml` and the GitHub release notes.
-- [ ] Pushing further site updates needs a GitHub login in Git Credential
-      Manager or a personal access token; the CLI is not authenticated yet.
+- [x] The unused Cloudflare Pages project `slidelink` (serving
+      `slidelink-avn.pages.dev`) was deleted; the Worker is the only deployment.
+- [x] Pushing from this machine works again with the stored git credentials.
+- [ ] Purchase **slidelink.dev** (verified unregistered), add it under
+      **Workers & Pages → slidelink → Settings → Domains & Routes**, then run
+      `.\set-domain.ps1 slidelink.dev` and redeploy. Also update the GitHub
+      release notes to the new domain.
+- [ ] Decide on code signing. The 1.0.0 installer is unsigned, so SmartScreen
+      warns and some browsers leave a `.crdownload` file until the download is
+      confirmed. Signing needs a paid certificate; do it for a later release.
 
 ## Local preview
 

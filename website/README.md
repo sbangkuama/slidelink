@@ -64,9 +64,9 @@ node serve.mjs
 5. Contact and privacy links point at
    `https://github.com/sbangkuama/slidelink/issues`. When a domain and mailbox
    exist, swap them back to `mailto:` links.
-6. When a domain is purchased, replace `https://slidelink.sbangkuama.workers.dev`
-   in `public/index.html`, `public/docs/index.html`, `public/robots.txt`, and
-   `public/sitemap.xml`, then redeploy.
+6. When a domain is purchased, run `.\set-domain.ps1 <domain>` and redeploy. It
+   rewrites the canonical, Open Graph and JSON-LD URLs plus `robots.txt` and
+   `sitemap.xml`, then reports any `workers.dev` references left behind.
 
 `script.js` blocks the download button and shows a setup warning while
 `config.js` still contains `YOUR-GITHUB-ORG`, so an unconfigured deploy cannot
@@ -116,7 +116,14 @@ npx netlify-cli deploy --prod --dir public
 2. Cloudflare creates the DNS record automatically because the domain's zone is
    in this account; otherwise follow the CNAME it shows.
 3. Enable **Always Use HTTPS** and **Automatic HTTPS Rewrites** in the zone.
-4. Replace the `workers.dev` URLs listed in step 6 above, then redeploy.
+4. Run `.\set-domain.ps1 <domain>` to replace every `workers.dev` URL, then
+   redeploy.
+
+```powershell
+cd website
+.\set-domain.ps1 slidelink.dev
+.\deploy.ps1
+```
 
 ## Test the site
 
