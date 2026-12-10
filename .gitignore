@@ -1,0 +1,27 @@
+# This public repository holds the SlideLink marketing site and release assets.
+# The desktop app / live-session server source is not published here.
+node_modules/
+build/
+dist/
+dist-server/
+electron/
+server/
+shared/
+src/
+release/
+qa/
+
+/index.html
+/package.json
+/package-lock.json
+/tsconfig.json
+/tsconfig.server.json
+/vite.config.ts
+/USER-MANUAL.md
+/USER-MANUAL.html
+/SlideLink-User-Manual.pdf
+/RELEASE-NOTES-1.0.0.md
+
+*.log
+.DS_Store
+Thumbs.db

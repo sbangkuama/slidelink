@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Documentation — SlideLink</title>
+    <meta
+      name="description"
+      content="Install SlideLink, build your first presentation, run live activities, and export results. The quick guide to everything in the app."
+    />
+    <meta name="theme-color" content="#0f766e" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://slidelink.sbangkuama.workers.dev/docs/" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/docs/docs.css" />
+  </head>
+  <body class="docs-page">
+    <header class="docs-header">
+      <a class="brand" href="/" aria-label="SlideLink home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 13a5 5 0 0 0 7.5.5l2-2a5 5 0 0 0-7-7l-1.2 1.2" />
+            <path d="M14 11a5 5 0 0 0-7.5-.5l-2 2a5 5 0 0 0 7 7l1.2-1.2" />
+          </svg>
+        </span>
+        <span class="brand-word">Slide<span>Link</span></span>
+      </a>
+      <nav class="docs-topnav" aria-label="Site">
+        <a href="/#features">Features</a>
+        <a href="/#download">Download</a>
+        <a href="/join/">Join a class</a>
+        <a class="docs-topnav-cta" href="/manual/SlideLink-User-Manual.pdf">Full manual (PDF)</a>
+      </nav>
+    </header>
+
+    <div class="docs-shell">
+      <aside class="docs-side" aria-label="On this page">
+        <p class="docs-side-title">On this page</p>
+        <nav>
+          <a href="#install">Install</a>
+          <a href="#first-deck">Your first deck</a>
+          <a href="#activities">Add activities</a>
+          <a href="#present">Present</a>
+          <a href="#join">Students join</a>
+          <a href="#results">Results and export</a>
+          <a href="#powerpoint">Import PowerPoint</a>
+          <a href="#shortcuts">Keyboard shortcuts</a>
+          <a href="#troubleshooting">Troubleshooting</a>
+        </nav>
+        <div class="docs-side-card">
+          <strong>Need the full reference?</strong>
+          <p>The 18-page manual covers every screen, menu, and setting.</p>
+          <a href="/manual/SlideLink-User-Manual.pdf">Open the PDF manual</a>
+        </div>
+      </aside>
+
+      <main class="docs-main">
+        <span class="eyebrow">Documentation</span>
+        <h1>Everything you need to teach with SlideLink.</h1>
+        <p class="docs-lead">
+          This guide gets you from installer to live classroom in about ten
+          minutes. Each section links back to the full manual where there is more
+          detail.
+        </p>
+
+        <section id="install">
+          <h2>Install</h2>
+          <p>
+            Download the installer from the
+            <a href="/#download">download section</a>, then run it. SlideLink
+            installs per user, creates a desktop shortcut, and registers
+            <code>.sldk</code> files so a presentation opens with a double-click.
+          </p>
+          <div class="docs-callout">
+            <strong>Windows SmartScreen</strong>
+            <p>
+              The installer is not code-signed yet, so Windows may show “Windows
+              protected your PC”. Choose <strong>More info</strong> →
+              <strong>Run anyway</strong>. You can verify the file with the
+              SHA-256 checksum shown on the download page.
+            </p>
+          </div>
+          <p>
+            SlideLink needs Windows 10 or 11 (64-bit) and about 300 MB of disk
+            space. Editing and presenting do not require an account or an
+            internet connection.
+          </p>
+        </section>
+
+        <section id="first-deck">
+          <h2>Your first deck</h2>
+          <ol class="docs-steps">
+            <li>
+              <strong>Create.</strong> On the Home screen choose
+              <em>New presentation</em>. A sample lesson is included if you want
+              to explore first.
+            </li>
+            <li>
+              <strong>Add slides.</strong> Use the slide rail on the left to add,
+              duplicate, reorder, or delete slides.
+            </li>
+            <li>
+              <strong>Add content.</strong> Insert text, images, video, and shapes
+              with the toolbar. Drag to move, pull a handle to resize, and
+              double-click text to edit it in place.
+            </li>
+            <li>
+              <strong>Save.</strong> Press <kbd>Ctrl</kbd> + <kbd>S</kbd>. The deck
+              becomes a single <code>.sldk</code> file with images and small videos
+              embedded.
+            </li>
+          </ol>
+          <p>
+            Right-click any element for cut, copy, paste, duplicate, hyperlink,
+            and layer order. Right-click a blank slide area to paste, change the
+            background, or add a slide.
+          </p>
+        </section>
+
+        <section id="activities">
+          <h2>Add activities</h2>
+          <p>
+            Activities are slides that students answer from their own devices.
+            Insert one from the activity menu, then fill in the question, the
+            options, and the settings.
+          </p>
+
+          <div class="docs-table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Activity</th>
+                  <th>Best for</th>
+                  <th>Options</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Activity">Multiple choice</td>
+                  <td data-label="Best for">Quick checks, polls, exit tickets</td>
+                  <td data-label="Options">2–6 options, optional correct answer, points</td>
+                </tr>
+                <tr>
+                  <td data-label="Activity">Word cloud</td>
+                  <td data-label="Best for">One-word ideas and themes</td>
+                  <td data-label="Options">Prompt, duplicate handling</td>
+                </tr>
+                <tr>
+                  <td data-label="Activity">Short answer</td>
+                  <td data-label="Best for">Reflections and predictions</td>
+                  <td data-label="Options">Prompt, response length, points</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            Turn on scoring when you want a leaderboard. Correct answers earn the
+            points you set; participation is still recorded for everyone.
+          </p>
+        </section>
+
+        <section id="present">
+          <h2>Present</h2>
+          <ol class="docs-steps">
+            <li>
+              <strong>Start.</strong> Choose <em>Present</em>, then start a live
+              session. SlideLink shows the join address, class code, and QR code.
+            </li>
+            <li>
+              <strong>Navigate.</strong> Use the arrow keys, Page Up/Down, or Space.
+              Press <kbd>F</kbd> for full screen and <kbd>L</kbd> to show or hide
+              the live panel.
+            </li>
+            <li>
+              <strong>Run the activity.</strong> When an activity slide appears,
+              answers arrive on screen as students submit. Close the activity to
+              reveal results and the leaderboard.
+            </li>
+          </ol>
+          <p>
+            You can present without starting a session if you only need the
+            slides. Press <kbd>Esc</kbd> to leave full screen or end the
+            presentation.
+          </p>
+        </section>
+
+        <section id="join">
+          <h2>Students join</h2>
+          <p>
+            Students do not install anything and do not create accounts. They
+            connect to the same classroom network as the teacher PC, open the
+            address shown on the big screen, enter the class code, and type a
+            display name.
+          </p>
+          <div class="docs-callout amber">
+            <strong>Online joining is coming</strong>
+            <p>
+              Today the join address is served by the teacher PC on the local
+              network. The <a href="/join/">Join a class</a> page on this site will
+              handle internet joining once the SlideLink session service ships.
+            </p>
+          </div>
+          <p>
+            If students cannot connect, confirm they are on the same Wi-Fi, that
+            the address opens on the teacher PC, and that Windows Firewall allows
+            port <code>3784</code>.
+          </p>
+        </section>
+
+        <section id="results">
+          <h2>Results and export</h2>
+          <p>
+            Ending a session opens the results page: participation, average score,
+            correct-answer rate per activity, response distributions, and a
+            student-by-student table. SlideLink also writes a CSV of every
+            response to your Downloads folder.
+          </p>
+          <p>
+            The CSV opens in Excel, Google Sheets, or any spreadsheet tool. Use it
+            for grades, exit-ticket checks, or a record of who contributed.
+          </p>
+        </section>
+
+        <section id="powerpoint">
+          <h2>Import PowerPoint</h2>
+          <p>
+            SlideLink imports standard <code>.pptx</code> files without Office
+            installed. Text, images, common shapes, tables, backgrounds, and theme
+            fonts carry over. Animations, transitions, charts, SmartArt, audio, and
+            embedded video do not.
+          </p>
+          <p>
+            For a clean import, flatten complex grouped shapes in PowerPoint first,
+            and replace charts with an image of the chart.
+          </p>
+        </section>
+
+        <section id="shortcuts">
+          <h2>Keyboard shortcuts</h2>
+          <div class="docs-shortcuts">
+            <div>
+              <h3>Editor</h3>
+              <dl>
+                <div><dt><kbd>Ctrl</kbd> + <kbd>C</kbd></dt><dd>Copy element</dd></div>
+                <div><dt><kbd>Ctrl</kbd> + <kbd>X</kbd></dt><dd>Cut element</dd></div>
+                <div><dt><kbd>Ctrl</kbd> + <kbd>V</kbd></dt><dd>Paste element</dd></div>
+                <div><dt><kbd>Ctrl</kbd> + <kbd>D</kbd></dt><dd>Duplicate element</dd></div>
+                <div><dt><kbd>Delete</kbd></dt><dd>Delete selection</dd></div>
+                <div><dt><kbd>Esc</kbd></dt><dd>Deselect or close menu</dd></div>
+              </dl>
+            </div>
+            <div>
+              <h3>Presenting</h3>
+              <dl>
+                <div><dt><kbd>→</kbd> / <kbd>Space</kbd></dt><dd>Next slide</dd></div>
+                <div><dt><kbd>←</kbd></dt><dd>Previous slide</dd></div>
+                <div><dt><kbd>Home</kbd> / <kbd>End</kbd></dt><dd>First / last slide</dd></div>
+                <div><dt><kbd>F</kbd></dt><dd>Toggle full screen</dd></div>
+                <div><dt><kbd>L</kbd></dt><dd>Show / hide live panel</dd></div>
+                <div><dt><kbd>Esc</kbd></dt><dd>Exit full screen or presentation</dd></div>
+              </dl>
+            </div>
+          </div>
+        </section>
+
+        <section id="troubleshooting">
+          <h2>Troubleshooting</h2>
+          <details open>
+            <summary>Students cannot join</summary>
+            <p>
+              Check that everyone is on the same network, that the address shown on
+              screen loads on the teacher PC, and that port <code>3784</code> is
+              allowed through Windows Firewall.
+            </p>
+          </details>
+          <details>
+            <summary>The QR code or address does not appear</summary>
+            <p>
+              Start the live session from presentation mode and make sure the
+              teacher PC is connected to the classroom network. Switch off any VPN
+              that may isolate the device.
+            </p>
+          </details>
+          <details>
+            <summary>A presentation will not open</summary>
+            <p>
+              Confirm the file ends in <code>.sldk</code> and was not renamed from
+              another format. Use <em>Open</em> in the app rather than
+              double-clicking a file from an email preview.
+            </p>
+          </details>
+          <details>
+            <summary>Video is missing after copying the file</summary>
+            <p>
+              Large videos are linked rather than embedded. Keep the video file
+              beside the presentation or re-add it on the new computer.
+            </p>
+          </details>
+          <details>
+            <summary>Port 3784 is already in use</summary>
+            <p>
+              Another SlideLink window or presentation session may still be
+              running. Close it, then start the session again.
+            </p>
+          </details>
+          <details>
+            <summary>Fonts look different on another PC</summary>
+            <p>
+              SlideLink uses the fonts installed on the computer. For a consistent
+              look, use common fonts or install the same fonts on the presenting
+              machine.
+            </p>
+          </details>
+        </section>
+
+        <div class="docs-cta">
+          <div>
+            <h2>Ready to try it?</h2>
+            <p>Install SlideLink and open the sample lesson.</p>
+          </div>
+          <a class="btn btn-primary btn-lg" href="/#download">Download for Windows</a>
+        </div>
+      </main>
+    </div>
+
+    <footer class="legal-footer docs-footer">
+      © <span id="docs-year">2026</span> SlideLink ·
+      <a href="/">Home</a> ·
+      <a href="/privacy/">Privacy</a> ·
+      <a href="/terms/">Terms</a>
+    </footer>
+
+    <script>
+      document.getElementById("docs-year").textContent = String(new Date().getFullYear());
+    </script>
+  </body>
+</html>

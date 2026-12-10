@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found — SlideLink</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+    <style>
+      .notfound {
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        padding: 40px 24px;
+        text-align: center;
+      }
+      .notfound-card {
+        max-width: 460px;
+      }
+      .notfound-code {
+        display: block;
+        font-family: var(--display);
+        font-size: clamp(4rem, 14vw, 7rem);
+        font-weight: 700;
+        letter-spacing: -0.07em;
+        line-height: 1;
+        color: rgba(15, 118, 110, 0.18);
+      }
+      .notfound h1 {
+        margin: 10px 0 12px;
+        font-size: 2rem;
+      }
+      .notfound p {
+        margin-bottom: 24px;
+        color: var(--slate);
+      }
+      .notfound-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="notfound">
+      <div class="notfound-card">
+        <span class="notfound-code">404</span>
+        <h1>This slide went missing.</h1>
+        <p>
+          The page you are looking for does not exist or has moved. Head back to
+          the homepage or grab the latest version of SlideLink.
+        </p>
+        <div class="notfound-actions">
+          <a class="btn btn-primary" href="/">Back to home</a>
+          <a class="btn btn-ghost" href="/#download">Download SlideLink</a>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
