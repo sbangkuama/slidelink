@@ -39,13 +39,15 @@ cd website
 
 ## 3. Still open
 
-- [ ] `hello@slidelink.app` / `privacy@slidelink.app` mailboxes do not exist yet;
-      the `mailto:` links are inert until a domain and mailbox exist.
+- [x] Site source is on GitHub (`sbangkuama/slidelink`, commit `7ce2260`).
+- [x] Contact and privacy links point at the GitHub issue tracker instead of
+      the `slidelink.app` mailboxes, which do not exist yet. Swap them back to
+      `mailto:` once a domain and mailbox are set up.
 - [ ] Purchase a domain, then replace `https://slidelink.sbangkuama.workers.dev`
       in `public/index.html`, `public/docs/index.html`, `public/robots.txt`,
       `public/sitemap.xml` and the GitHub release notes.
-- [ ] Push the site source to GitHub (the repo currently holds only `README.md`;
-      the site is deployed from this folder, not from the repo).
+- [ ] Pushing further site updates needs a GitHub login in Git Credential
+      Manager or a personal access token; the CLI is not authenticated yet.
 
 ## Local preview
 

@@ -61,8 +61,9 @@ node serve.mjs
    - `releaseUrl` → `https://github.com/<org>/slidelink/releases`
    - bump `version`, `size`, `released`, and `sha256` for each release
 4. Replace `YOUR-GITHUB-ORG` in `public/index.html` (footer + download links).
-5. Set up a mailbox for `hello@slidelink.app` / `privacy@slidelink.app`, or edit
-   the `mailto:` links to an address you control.
+5. Contact and privacy links point at
+   `https://github.com/sbangkuama/slidelink/issues`. When a domain and mailbox
+   exist, swap them back to `mailto:` links.
 6. When a domain is purchased, replace `https://slidelink.sbangkuama.workers.dev`
    in `public/index.html`, `public/docs/index.html`, `public/robots.txt`, and
    `public/sitemap.xml`, then redeploy.
