@@ -20,8 +20,8 @@ The installer is not code-signed yet, so SmartScreen may warn: choose **More inf
 
 ## Site
 
-- Product and docs: https://slidelink.pages.dev
-- Quick start: https://slidelink.pages.dev/docs/
+- Product and docs: https://slidelink.sbangkuama.workers.dev
+- Quick start: https://slidelink.sbangkuama.workers.dev/docs/
 
 ## Status
 
