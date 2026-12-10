@@ -478,6 +478,10 @@
               <p class="download-note">
                 Windows may show a SmartScreen warning because the installer is
                 not code-signed. Choose <strong>More info → Run anyway</strong>.
+                If Edge saves the file as
+                <strong>Unconfirmed ….crdownload</strong>, open Downloads
+                (<kbd>Ctrl</kbd> + <kbd>J</kbd>) and choose
+                <strong>Keep</strong>.
               </p>
             </div>
 
@@ -516,6 +520,19 @@
           </div>
 
           <div class="faq reveal">
+            <details>
+              <summary>Windows saved the installer as “Unconfirmed …crdownload”.</summary>
+              <p>
+                Edge names a download that way while its security check is
+                pending. Open the Downloads panel
+                (<kbd>Ctrl</kbd> + <kbd>J</kbd>), find SlideLink, and choose
+                <strong>Keep</strong>; Edge renames the file to
+                <code>SlideLink-Setup-1.0.0.exe</code>. If the entry is gone but
+                the file is the full 81.5 MB, rename it to
+                <code>SlideLink-Setup-1.0.0.exe</code> and run it. The SHA-256
+                checksum on the download page confirms the file is intact.
+              </p>
+            </details>
             <details>
               <summary>Do students need to install anything?</summary>
               <p>
