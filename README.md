@@ -1,20 +1,20 @@
 # SlideLink
 
-Turn a deck you already have into a live, interactive class session on your local network.
+Turn a deck you already have into a live, interactive class session on any network.
 
 - **Present** from the classroom PC — students follow along on their phones.
-- **Join by code** — no student install, just a browser.
+- **Join from anywhere** — share a link and class code; no student install, just a browser.
 - **Live polls and quizzes** with results as they arrive.
 - **Annotate and point** on the slide while students watch in real time.
-- **Runs offline** over your classroom LAN.
+- **Same-Wi-Fi fallback** keeps the class running when the internet is down.
 
 ## Download
 
-Windows 10/11 (x64) · v1.0.0 · 81.5 MB
+Windows 10/11 (x64) · v1.1.0 · 81.5 MB
 
-https://github.com/sbangkuama/slidelink/releases/latest/download/SlideLink-Setup-1.0.0.exe
+https://github.com/sbangkuama/slidelink/releases/latest/download/SlideLink-Setup-1.1.0.exe
 
-SHA-256 `61741B2E79C9854DD6119398BC75287FA15728B408EDBD595F797B0679B54947`
+SHA-256 `94698283F2527238792C43BD7A7E5FCC7026A9E00EE18D48D090984F4808D199`
 
 The installer is not code-signed yet, so SmartScreen may warn: choose **More info** → **Run anyway**.
 
@@ -25,7 +25,7 @@ The installer is not code-signed yet, so SmartScreen may warn: choose **More inf
 
 ## Status
 
-Phase 1: public site and Windows installer. The live-session service and the student join page are in progress.
+Phase 2: students can join a live class from any network through the SlideLink relay. Same-Wi-Fi joining remains available as a fallback.
 
 ---
 

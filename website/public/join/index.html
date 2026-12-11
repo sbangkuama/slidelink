@@ -33,17 +33,9 @@
         <span class="join-live"><span class="live-dot" aria-hidden="true"></span> Live classroom</span>
         <h1>Join your class</h1>
         <p class="join-lead">
-          Ask your teacher for the six-letter class code on the big screen, then
-          enter it below.
+          Ask your teacher for the six-letter class code shown on the big screen,
+          then enter it to join from any phone, tablet, or laptop.
         </p>
-
-        <div class="join-notice" role="status">
-          <strong>Online joining is launching soon.</strong>
-          <span>
-            Until it opens, use the join address shown in SlideLink on the
-            classroom screen. No student app or account is needed.
-          </span>
-        </div>
 
         <form class="join-form" id="join-form" novalidate>
           <label class="join-label" for="class-code">Class code</label>
@@ -58,18 +50,6 @@
             spellcheck="false"
             maxlength="6"
             placeholder="ABCDEF"
-            aria-describedby="join-error"
-          />
-
-          <label class="join-label" for="student-name">Your name</label>
-          <input
-            class="join-name"
-            id="student-name"
-            name="name"
-            type="text"
-            autocomplete="name"
-            maxlength="40"
-            placeholder="e.g. Maya Chen"
             aria-describedby="join-error"
           />
 
@@ -90,7 +70,7 @@
           </div>
           <div>
             <span>2</span>
-            <p>Enter the class code and your name.</p>
+            <p>Enter the class code, then add your name on the next screen.</p>
           </div>
           <div>
             <span>3</span>
@@ -103,7 +83,7 @@
         <h2>What you need</h2>
         <ul>
           <li>A phone, tablet, or laptop with a browser.</li>
-          <li>A connection to the classroom network.</li>
+          <li>A connection to the internet — same Wi-Fi or anywhere else.</li>
           <li>The class code from your teacher.</li>
         </ul>
         <p class="join-side-note">
@@ -124,13 +104,15 @@
       <a href="https://github.com/sbangkuama/slidelink/issues">Need help?</a>
     </footer>
 
+    <script src="/config.js"></script>
     <script>
       (function () {
         var form = document.getElementById("join-form");
         var code = document.getElementById("class-code");
-        var name = document.getElementById("student-name");
         var error = document.getElementById("join-error");
         var year = document.getElementById("join-year");
+        var config = window.SLIDELINK_CONFIG || {};
+        var relay = String(config.cloudJoinUrl || "https://slidelink-relay.sbangkuama.workers.dev/join").replace(/\/+$/, "");
         if (year) year.textContent = String(new Date().getFullYear());
         if (!form) return;
 
@@ -141,30 +123,17 @@
         form.addEventListener("submit", function (event) {
           event.preventDefault();
           var value = code.value.trim();
-          var who = name.value.trim();
 
           if (value.length !== 6) {
             error.textContent = "Enter the 6-letter class code from the big screen.";
             code.focus();
             return;
           }
-          if (!who) {
-            error.textContent = "Enter your name so your teacher knows who answered.";
-            name.focus();
-            return;
-          }
 
           error.textContent = "";
           form.querySelector("button").disabled = true;
-          form.querySelector("button").textContent = "Joining…";
-          window.setTimeout(function () {
-            error.textContent =
-              "Online joining opens soon. For now, use the join address shown on the classroom screen.";
-            var button = form.querySelector("button");
-            button.disabled = false;
-            button.innerHTML =
-              'Join class <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>';
-          }, 700);
+          form.querySelector("button").textContent = "Opening your class…";
+          window.location.href = relay + "/" + value;
         });
       })();
     </script>

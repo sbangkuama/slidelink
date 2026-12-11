@@ -19,6 +19,10 @@ if ($Domain -notmatch "^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0
 $OldHost = "slidelink.sbangkuama.workers.dev"
 $OldUrl = "https://$OldHost"
 $NewUrl = "https://$Domain"
+# The class relay keeps its own worker; give it a subdomain at the same time
+# (Cloudflare dashboard: slidelink-relay -> Settings -> Domains & Routes).
+$OldRelayHost = "slidelink-relay.sbangkuama.workers.dev"
+$NewRelayHost = "join.$Domain"
 
 $targets = @(
   "public\index.html",
@@ -26,6 +30,7 @@ $targets = @(
   "public\privacy\index.html",
   "public\terms\index.html",
   "public\join\index.html",
+  "public\config.js",
   "public\robots.txt",
   "public\sitemap.xml",
   "README.md",
@@ -36,8 +41,9 @@ $changed = @()
 foreach ($file in $targets) {
   if (-not (Test-Path $file)) { continue }
   $raw = Get-Content $file -Raw -Encoding UTF8
-  if ($raw -notmatch [regex]::Escape($OldHost)) { continue }
+  if ($raw -notmatch [regex]::Escape($OldHost) -and $raw -notmatch [regex]::Escape($OldRelayHost)) { continue }
   $updated = $raw.Replace($OldUrl, $NewUrl).Replace($OldHost, $Domain)
+  $updated = $updated.Replace($OldRelayHost, $NewRelayHost)
   if ($updated -ceq $raw) { continue }
   [System.IO.File]::WriteAllText((Resolve-Path $file), $updated, (New-Object System.Text.UTF8Encoding($false)))
   $changed += $file

@@ -84,7 +84,7 @@
               Downloads (<kbd>Ctrl</kbd> + <kbd>J</kbd>) and choose
               <strong>Keep</strong>. A complete installer is 81.5 MB; if the
               download entry is gone, rename the file to
-              <code>SlideLink-Setup-1.0.0.exe</code> and run it.
+              <code>SlideLink-Setup-1.1.0.exe</code> and run it.
             </p>
           </div>
           <p>
@@ -195,23 +195,24 @@
         <section id="join">
           <h2>Students join</h2>
           <p>
-            Students do not install anything and do not create accounts. They
-            connect to the same classroom network as the teacher PC, open the
-            address shown on the big screen, enter the class code, and type a
-            display name.
+            Students do not install anything and do not create accounts. Start
+            the session, show the join link and class code on the big screen,
+            and students open the link on any network — school Wi-Fi, home, or
+            mobile data — then enter the code and their name.
           </p>
-          <div class="docs-callout amber">
-            <strong>Online joining is coming</strong>
+          <div class="docs-callout">
+            <strong>Same Wi-Fi still works</strong>
             <p>
-              Today the join address is served by the teacher PC on the local
-              network. The <a href="/join/">Join a class</a> page on this site will
-              handle internet joining once the SlideLink session service ships.
+              When the internet is unavailable, SlideLink also serves the class
+              from the teacher PC on the local network. Students on the same
+              Wi-Fi can use that address instead; no class data leaves the room.
             </p>
           </div>
           <p>
-            If students cannot connect, confirm they are on the same Wi-Fi, that
-            the address opens on the teacher PC, and that Windows Firewall allows
-            port <code>3784</code>.
+            If students cannot connect, confirm the join link matches the one in
+            the live panel, that the class has not ended, and that the teacher PC
+            has an internet connection. On the same-Wi-Fi fallback, check port
+            <code>3784</code> and Windows Firewall.
           </p>
         </section>
 
@@ -276,17 +277,19 @@
           <details open>
             <summary>Students cannot join</summary>
             <p>
-              Check that everyone is on the same network, that the address shown on
-              screen loads on the teacher PC, and that port <code>3784</code> is
-              allowed through Windows Firewall.
+              Check that the join link on screen matches the live panel and that
+              the teacher PC is online. For the same-Wi-Fi fallback, confirm the
+              local address loads on the teacher PC and that port
+              <code>3784</code> is allowed through Windows Firewall.
             </p>
           </details>
           <details>
             <summary>The QR code or address does not appear</summary>
             <p>
-              Start the live session from presentation mode and make sure the
-              teacher PC is connected to the classroom network. Switch off any VPN
-              that may isolate the device.
+              Start the live session from presentation mode. The online join
+              link needs an internet connection; without one, SlideLink shows
+              the local address instead. Switch off any VPN that may isolate the
+              device.
             </p>
           </details>
           <details>

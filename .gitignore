@@ -10,6 +10,7 @@ shared/
 src/
 release/
 qa/
+cloud/
 
 /index.html
 /package.json
@@ -21,6 +22,7 @@ qa/
 /USER-MANUAL.html
 /SlideLink-User-Manual.pdf
 /RELEASE-NOTES-1.0.0.md
+/RELEASE-NOTES-1.1.0.md
 /ROADMAP-PHASES-2-9.md
 
 *.log
