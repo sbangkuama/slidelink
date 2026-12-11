@@ -21,6 +21,7 @@ qa/
 /USER-MANUAL.html
 /SlideLink-User-Manual.pdf
 /RELEASE-NOTES-1.0.0.md
+/ROADMAP-PHASES-2-9.md
 
 *.log
 .DS_Store
