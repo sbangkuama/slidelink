@@ -10,9 +10,9 @@ Turn a deck you already have into a live, interactive class session on any netwo
 
 ## Download
 
-Windows 10/11 (x64) · v1.1.0 · 81.5 MB
+Windows 10/11 (x64) · v1.2.0 · 81.5 MB
 
-https://github.com/sbangkuama/slidelink/releases/latest/download/SlideLink-Setup-1.1.0.exe
+https://github.com/sbangkuama/slidelink/releases/latest/download/SlideLink-Setup-1.2.0.exe
 
 SHA-256 `94698283F2527238792C43BD7A7E5FCC7026A9E00EE18D48D090984F4808D199`
 
