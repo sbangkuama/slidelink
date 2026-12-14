@@ -2,11 +2,22 @@
 
 Status: **the release is published and the site is live.**
 
-Current release: **2.1.0 (Tameno)** — see [Release 2.1.0](#release-210--streaks-badges-and-team-play-done).
+Current release: **2.2.0 (Tameno)** — see [Release 2.2.0](#release-220--presenter-view-and-presentation-tools-done).
 
 - Original launch release: https://github.com/sbangkuama/tameno/releases/tag/v1.0.0
 - Site: **https://tameno.sbangkuama.workers.dev**
 - 1.x installer: https://github.com/sbangkuama/tameno/releases/download/v1.0.0/SlideLink-Setup-1.0.0.exe
+
+## Release 2.2.0 — presenter view and presentation tools (done)
+
+- Tag `v2.2.0` published as **Tameno 2.2.0** with
+  `Tameno-Setup-2.2.0.exe` (84,855,670 bytes) and its blockmap.
+- SHA-256 `10D16DF891243A9DE755C95922ADE0889AE5F56433C8D5508566431205785292`.
+- Packaged by the private GitHub Actions pipeline (`sbangkuama/tameno-build`,
+  run `49227627329`); the release asset digest from the GitHub API matched.
+- Adds a presenter view window with speaker notes, next-slide preview, and
+  timer; pen annotations, laser pointer, spotlight, zoom, blank screen, and an
+  on-slide timer. Both windows stay in sync over a `BroadcastChannel`.
 
 ## Release 2.1.0 — streaks, badges and team play (done)
 
