@@ -2,13 +2,24 @@
 
 Status: **the release is published and the site is live.**
 
-- Release: https://github.com/sbangkuama/tameno/releases/tag/v1.0.0
+Current release: **2.0.0 (Tameno)** — see [Release 2.0.0](#release-200--tameno-rename-done).
+
+- Original launch release: https://github.com/sbangkuama/tameno/releases/tag/v1.0.0
 - Site: **https://tameno.sbangkuama.workers.dev**
-- Installer: https://github.com/sbangkuama/tameno/releases/latest/download/Tameno-Setup-1.0.0.exe
+- 1.x installer: https://github.com/sbangkuama/tameno/releases/download/v1.0.0/SlideLink-Setup-1.0.0.exe
+
+## Release 2.0.0 — Tameno rename (done)
+
+- Tag `v2.0.0` published as **Tameno 2.0.0** with
+  `Tameno-Setup-2.0.0.exe` (85,524,478 bytes) and its blockmap.
+- SHA-256 `7F58661689255B582512578D6E93300F41841320150C91C65A4808A097EC4932`;
+  the public download was pulled back and the hash matched.
+- Site worker `tameno` redeployed; homepage, docs, manual PDF and screenshots
+  verified live with no SlideLink text remaining.
 
 ## 1. GitHub release — done
 
-- Tag `v1.0.0` published, asset `Tameno-Setup-1.0.0.exe` (85,506,141 bytes).
+- Tag `v1.0.0` published, asset `SlideLink-Setup-1.0.0.exe` (85,506,141 bytes).
 - Download URL verified end to end: the full 81.6 MB file was pulled back and its
   SHA-256 matched `61741B2E79C9854DD6119398BC75287FA15728B408EDBD595F797B0679B54947`.
 
@@ -18,7 +29,7 @@ Checking it yourself:
 (Invoke-RestMethod https://api.github.com/repos/sbangkuama/tameno/releases/latest) |
   Select-Object tag_name, draft, prerelease, published_at
 
-Get-FileHash "$env:USERPROFILE\Downloads\Tameno-Setup-1.0.0.exe" -Algorithm SHA256
+Get-FileHash "$env:USERPROFILE\Downloads\SlideLink-Setup-1.0.0.exe" -Algorithm SHA256
 ```
 
 ## 2. Site hosting — done
