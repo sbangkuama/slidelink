@@ -1,4 +1,4 @@
-// Zero-dependency static preview server for the SlideLink site.
+// Zero-dependency static preview server for the Tameno site.
 // Usage: node serve.mjs [port]
 import { createServer } from "node:http";
 import { readFile, stat } from "node:fs/promises";
@@ -69,5 +69,5 @@ const server = createServer(async (req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`SlideLink site preview: http://localhost:${PORT}`);
+  console.log(`Tameno site preview: http://localhost:${PORT}`);
 });

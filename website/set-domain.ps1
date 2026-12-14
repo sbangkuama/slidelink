@@ -1,5 +1,5 @@
-# Point every SlideLink URL at the production domain.
-# Usage: .\set-domain.ps1 slidelink.dev
+# Point every Tameno URL at the production domain.
+# Usage: .\set-domain.ps1 tameno.dev
 # Rewrites canonical/OG/JSON-LD tags, robots.txt, sitemap.xml and the docs, then
 # reports anything left pointing at the old workers.dev host.
 param(
@@ -16,12 +16,12 @@ if ($Domain -notmatch "^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0
   exit 1
 }
 
-$OldHost = "slidelink.sbangkuama.workers.dev"
+$OldHost = "tameno.sbangkuama.workers.dev"
 $OldUrl = "https://$OldHost"
 $NewUrl = "https://$Domain"
 # The class relay keeps its own worker; give it a subdomain at the same time
-# (Cloudflare dashboard: slidelink-relay -> Settings -> Domains & Routes).
-$OldRelayHost = "slidelink-relay.sbangkuama.workers.dev"
+# (Cloudflare dashboard: tameno-relay -> Settings -> Domains & Routes).
+$OldRelayHost = "tameno-relay.sbangkuama.workers.dev"
 $NewRelayHost = "join.$Domain"
 
 $targets = @(
@@ -71,7 +71,7 @@ if ($leftover) {
 
 Write-Host ""
 Write-Host "Next steps:" -ForegroundColor Cyan
-Write-Host "  1. Cloudflare dashboard -> Workers & Pages -> slidelink -> Settings -> Domains & Routes -> Add custom domain -> $Domain"
+Write-Host "  1. Cloudflare dashboard -> Workers & Pages -> tameno -> Settings -> Domains & Routes -> Add custom domain -> $Domain"
 Write-Host "  2. .\deploy.ps1"
 Write-Host "  3. node ..\qa\site-check.cjs && node ..\qa\site-validate.cjs"
 Write-Host "  4. Update the GitHub release notes to the new domain."

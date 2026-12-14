@@ -1,4 +1,4 @@
-# SlideLink
+# Tameno
 
 Turn a deck you already have into a live, interactive class session on any network.
 
@@ -10,23 +10,23 @@ Turn a deck you already have into a live, interactive class session on any netwo
 
 ## Download
 
-Windows 10/11 (x64) · v1.2.0 · 81.5 MB
+Windows 10/11 (x64) · v2.0.0 · 81.6 MB
 
-https://github.com/sbangkuama/slidelink/releases/latest/download/SlideLink-Setup-1.2.0.exe
+https://github.com/sbangkuama/tameno/releases/latest/download/Tameno-Setup-2.0.0.exe
 
-SHA-256 `94698283F2527238792C43BD7A7E5FCC7026A9E00EE18D48D090984F4808D199`
+SHA-256 `7F58661689255B582512578D6E93300F41841320150C91C65A4808A097EC4932`
 
 The installer is not code-signed yet, so SmartScreen may warn: choose **More info** → **Run anyway**.
 
 ## Site
 
-- Product and docs: https://slidelink.sbangkuama.workers.dev
-- Quick start: https://slidelink.sbangkuama.workers.dev/docs/
+- Product and docs: https://tameno.sbangkuama.workers.dev
+- Quick start: https://tameno.sbangkuama.workers.dev/docs/
 
 ## Status
 
-Phase 2: students can join a live class from any network through the SlideLink relay. Same-Wi-Fi joining remains available as a fallback.
+Phase 2: students can join a live class from any network through the Tameno relay. Same-Wi-Fi joining remains available as a fallback.
 
 ---
 
-This repository hosts the SlideLink marketing site and release downloads. The desktop app source is not published here.
+This repository hosts the Tameno marketing site and release downloads. The desktop app source is not published here.

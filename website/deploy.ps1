@@ -1,4 +1,4 @@
-# Deploy the SlideLink site to Cloudflare (Workers static assets).
+# Deploy the Tameno site to Cloudflare (Workers static assets).
 # Usage: .\deploy.ps1
 # First run: run `npx wrangler login` once, then this script just deploys.
 $ErrorActionPreference = "Stop"
@@ -9,7 +9,7 @@ if ($config -match "github\.com/YOUR-GITHUB-ORG") {
   Write-Warning "config.js still points the download at YOUR-GITHUB-ORG. The download button will show a setup alert until you publish the GitHub Release and update it."
 }
 
-Write-Host "Deploying website\public to Cloudflare worker 'slidelink'..." -ForegroundColor Cyan
+Write-Host "Deploying website\public to Cloudflare worker 'tameno'..." -ForegroundColor Cyan
 
 # Wrangler writes progress and its upgrade banner to stderr. With
 # $ErrorActionPreference = "Stop" that aborts the script before the deploy
@@ -24,8 +24,8 @@ $result | ForEach-Object { Write-Host $_ }
 
 if ($code -eq 0) {
   Write-Host ""
-  Write-Host "Deployed. Live URL: https://slidelink.sbangkuama.workers.dev" -ForegroundColor Green
-  Write-Host "Custom domain: Workers & Pages -> slidelink -> Settings -> Domains & Routes." -ForegroundColor Green
+  Write-Host "Deployed. Live URL: https://tameno.sbangkuama.workers.dev" -ForegroundColor Green
+  Write-Host "Custom domain: Workers & Pages -> tameno -> Settings -> Domains & Routes." -ForegroundColor Green
 } else {
   Write-Host "Deploy failed. Run 'npx wrangler login' and try again." -ForegroundColor Red
   exit $code

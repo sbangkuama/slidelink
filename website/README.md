@@ -1,4 +1,4 @@
-# SlideLink public site
+# Tameno public site
 
 Static marketing site, documentation host, and the future student join entry
 point. No framework, no build step: everything in `public/` is shipped as-is.
@@ -9,17 +9,17 @@ point. No framework, no build step: everything in `public/` is shipped as-is.
 | --- | --- | --- |
 | Site | **Cloudflare** (Pages, served by Workers) | Free, no card, global CDN, free HTTPS |
 | Installer | **GitHub Releases** | Free, 2 GiB per file, no download cap |
-| Domain | `slidelink.sbangkuama.workers.dev` for now | Free; connect a purchased domain later |
+| Domain | `tameno.sbangkuama.workers.dev` for now | Free; connect a purchased domain later |
 
-Live URL: **https://slidelink.sbangkuama.workers.dev**
+Live URL: **https://tameno.sbangkuama.workers.dev**
 
-`slidelink.pages.dev` is already registered by another Cloudflare account, so it
-is not available to us — Cloudflare offered `slidelink-avn.pages.dev` instead. The
+`tameno.pages.dev` is already registered by another Cloudflare account, so it
+is not available to us — Cloudflare offered `tameno-avn.pages.dev` instead. The
 Workers subdomain is predictable and already wired into the canonical tags,
 Open Graph tags, sitemap, and robots file.
 
 Firebase Hosting also works, but its free Spark plan includes only 360 MB/day of
-transfer. A single install is 81.5 MB, so ~4 downloads a day would exhaust it.
+transfer. A single install is 81.6 MB, so ~4 downloads a day would exhaust it.
 Cloudflare Pages has no such cap, which matters the day a release gets shared.
 The site already includes `firebase.json`, so switching later is a one-command
 change if Phase 2 needs Firebase for auth or a database.
@@ -31,7 +31,7 @@ website/
     docs/            quick-start documentation
     join/            "Join a class" placeholder (Phase 2 wires this up)
     privacy/ terms/  legal pages
-    manual/          SlideLink-User-Manual.pdf
+    manual/          Tameno-User-Manual.pdf
     assets/          fonts + screenshots
     config.js        version, download URL, checksum
   deploy.ps1         Cloudflare Pages deploy helper
@@ -52,17 +52,17 @@ node serve.mjs
 
 ## Before going live
 
-1. Create a **public** GitHub repository (for example `slidelink`).
+1. Create a **public** GitHub repository (for example `tameno`).
 2. Create a release tagged `v1.0.0` and upload:
-   - `release/SlideLink-Setup-1.0.0.exe`
-   - `release/SlideLink-Setup-1.0.0.exe.blockmap` if you add electron-updater
+   - `release/Tameno-Setup-1.0.0.exe`
+   - `release/Tameno-Setup-1.0.0.exe.blockmap` if you add electron-updater
 3. Edit `public/config.js`:
-   - `downloadUrl` → `https://github.com/<org>/slidelink/releases/latest/download/SlideLink-Setup-1.0.0.exe`
-   - `releaseUrl` → `https://github.com/<org>/slidelink/releases`
+   - `downloadUrl` → `https://github.com/<org>/tameno/releases/latest/download/Tameno-Setup-1.0.0.exe`
+   - `releaseUrl` → `https://github.com/<org>/tameno/releases`
    - bump `version`, `size`, `released`, and `sha256` for each release
 4. Replace `YOUR-GITHUB-ORG` in `public/index.html` (footer + download links).
 5. Contact and privacy links point at
-   `https://github.com/sbangkuama/slidelink/issues`. When a domain and mailbox
+   `https://github.com/sbangkuama/tameno/issues`. When a domain and mailbox
    exist, swap them back to `mailto:` links.
 6. When a domain is purchased, run `.\set-domain.ps1 <domain>` and redeploy. It
    rewrites the canonical, Open Graph and JSON-LD URLs plus `robots.txt` and
@@ -81,12 +81,12 @@ cd website
 
 The script runs `npx wrangler deploy`, which uploads only changed files from
 `public/` (configured in `wrangler.jsonc`) and serves them at
-https://slidelink.sbangkuama.workers.dev. Run `npx wrangler login` once before
+https://tameno.sbangkuama.workers.dev. Run `npx wrangler login` once before
 the first deploy.
 
 Notes:
 - `wrangler pages deploy` now delegates to the Workers-based flow. The project is
-  a Worker named `slidelink` with static assets, not a classic Pages project.
+  a Worker named `tameno` with static assets, not a classic Pages project.
 - `public/_headers` and `public/_redirects` are both honoured.
 - `not_found_handling: "404-page"` in `wrangler.jsonc` makes `/404.html` the
   custom not-found page.
@@ -96,7 +96,7 @@ Notes:
 ```powershell
 npx firebase-tools login
 cd website
-npx firebase-tools use --add slidelink-site
+npx firebase-tools use --add tameno-site
 npx firebase-tools deploy --only hosting
 ```
 
@@ -112,7 +112,7 @@ npx netlify-cli deploy --prod --dir public
 ## Custom domain later
 
 1. Add the domain in the Cloudflare dashboard under **Workers & Pages →
-   slidelink → Settings → Domains & Routes → Add custom domain**.
+   tameno → Settings → Domains & Routes → Add custom domain**.
 2. Cloudflare creates the DNS record automatically because the domain's zone is
    in this account; otherwise follow the CNAME it shows.
 3. Enable **Always Use HTTPS** and **Automatic HTTPS Rewrites** in the zone.
@@ -121,7 +121,7 @@ npx netlify-cli deploy --prod --dir public
 
 ```powershell
 cd website
-.\set-domain.ps1 slidelink.dev
+.\set-domain.ps1 tameno.dev
 .\deploy.ps1
 ```
 

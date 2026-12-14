@@ -1,8 +1,8 @@
-/* SlideLink public site behavior */
+/* Tameno public site behavior */
 (function () {
   "use strict";
 
-  var config = window.SLIDELINK_CONFIG || {};
+  var config = window.TAMENO_CONFIG || {};
 
   function each(selector, fn) {
     Array.prototype.forEach.call(document.querySelectorAll(selector), fn);
