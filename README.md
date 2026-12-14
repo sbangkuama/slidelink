@@ -11,11 +11,11 @@ Turn a deck you already have into a live, interactive class session on any netwo
 
 ## Download
 
-Windows 10/11 (x64) · v2.1.0 · 81.6 MB
+Windows 10/11 (x64) · v2.1.0 · 80.9 MB
 
 https://github.com/sbangkuama/tameno/releases/latest/download/Tameno-Setup-2.1.0.exe
 
-SHA-256 `DB75B19F3C8FDD8414CA62DA987B7DA7D8916FDD3E0A38BA86B3C514470960AF`
+SHA-256 `712A3C93364A1D7648F4CC6665B467DA5C6BE70B9EC96E855E57C33A0013FB44`
 
 The installer is not code-signed yet, so SmartScreen may warn: choose **More info** → **Run anyway**.
 

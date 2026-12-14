@@ -2,13 +2,24 @@
 
 Status: **the release is published and the site is live.**
 
-Current release: **2.0.0 (Tameno)** — see [Release 2.0.0](#release-200--tameno-rename-done).
+Current release: **2.1.0 (Tameno)** — see [Release 2.1.0](#release-210--streaks-badges-and-team-play-done).
 
 - Original launch release: https://github.com/sbangkuama/tameno/releases/tag/v1.0.0
 - Site: **https://tameno.sbangkuama.workers.dev**
 - 1.x installer: https://github.com/sbangkuama/tameno/releases/download/v1.0.0/SlideLink-Setup-1.0.0.exe
 
-## Release 2.0.0 — Tameno rename (done)
+## Release 2.1.0 — streaks, badges and team play (done)
+
+- Tag `v2.1.0` published as **Tameno 2.1.0** with
+  `Tameno-Setup-2.1.0.exe` (84,846,299 bytes) and its blockmap.
+- SHA-256 `712A3C93364A1D7648F4CC6665B467DA5C6BE70B9EC96E855E57C33A0013FB44`.
+- Packaged by the private GitHub Actions pipeline (`sbangkuama/tameno-build`)
+  on a Windows runner because the local connection could not upload the 85 MB
+  asset. The published file was downloaded again, its SHA-256 matched, and the
+  packaged smoke, file-association, and close-guard tests passed against it.
+- Adds streak bonuses, badges, four-team standings, a teacher-revealed
+  leaderboard, and teacher game controls. The relay worker applies the same
+  rules for remote students.
 
 - Tag `v2.0.0` published as **Tameno 2.0.0** with
   `Tameno-Setup-2.0.0.exe` (85,524,569 bytes) and its blockmap.
