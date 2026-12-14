@@ -14,7 +14,7 @@ Windows 10/11 (x64) · v2.0.0 · 81.6 MB
 
 https://github.com/sbangkuama/tameno/releases/latest/download/Tameno-Setup-2.0.0.exe
 
-SHA-256 `7F58661689255B582512578D6E93300F41841320150C91C65A4808A097EC4932`
+SHA-256 `3143B29EDD88A471B6C32EE78DB615F47D9908F5424C33412190DCD572FF8FB3`
 
 The installer is not code-signed yet, so SmartScreen may warn: choose **More info** → **Run anyway**.
 

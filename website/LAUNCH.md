@@ -11,8 +11,8 @@ Current release: **2.0.0 (Tameno)** — see [Release 2.0.0](#release-200--tameno
 ## Release 2.0.0 — Tameno rename (done)
 
 - Tag `v2.0.0` published as **Tameno 2.0.0** with
-  `Tameno-Setup-2.0.0.exe` (85,524,478 bytes) and its blockmap.
-- SHA-256 `7F58661689255B582512578D6E93300F41841320150C91C65A4808A097EC4932`;
+  `Tameno-Setup-2.0.0.exe` (85,524,569 bytes) and its blockmap.
+- SHA-256 `3143B29EDD88A471B6C32EE78DB615F47D9908F5424C33412190DCD572FF8FB3`;
   the public download was pulled back and the hash matched.
 - Site worker `tameno` redeployed; homepage, docs, manual PDF and screenshots
   verified live with no SlideLink text remaining.
