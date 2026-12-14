@@ -18,6 +18,12 @@ Current release: **2.2.0 (Tameno)** — see [Release 2.2.0](#release-220--presen
 - Adds a presenter view window with speaker notes, next-slide preview, and
   timer; pen annotations, laser pointer, spotlight, zoom, blank screen, and an
   on-slide timer. Both windows stay in sync over a `BroadcastChannel`.
+- Site worker `tameno` deployed version `c70fbbe1-016a-47a4-a9ed-7b42f3fe1e2d`;
+  live page shows 2.2.0 / 80.9 MB, the manual PDF is 507,153 bytes, and the
+  download URL returns 84,855,670 bytes. Production site QA passed.
+- `qa/presenter.cjs`, `qa/run.cjs`, the packaged smoke, file-association, and
+  close-guard tests passed. The packaged smoke also opened the real second
+  presenter window and closed it cleanly.
 
 ## Release 2.1.0 — streaks, badges and team play (done)
 
