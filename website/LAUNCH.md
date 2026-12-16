@@ -8,6 +8,15 @@ Current release: **2.2.0 (Tameno)** — see [Release 2.2.0](#release-220--presen
 - Site: **https://tameno.sbangkuama.workers.dev**
 - 1.x installer: https://github.com/sbangkuama/tameno/releases/download/v1.0.0/SlideLink-Setup-1.0.0.exe
 
+## Release 2.3.0 - activities and quiz mode (in progress)
+
+- Target tag `v2.3.0` (Tameno 2.3.0) - installer build/publish pending via private `sbangkuama/tameno-build` workflow.
+- Adds true/false, ordering, poll, exit ticket activities and image-as-question-media; quiz mode (sequential with per-question timers, or self-paced).
+- Local verification passed: `npm run typecheck`, `npm run build`, `node qa/phase6.cjs` (7/7), `node qa/scoring.cjs` (11/11), `node qa/run.cjs` (e2e, class GYYTLQ), `node qa/site-validate.cjs`.
+- Cloud QA passed: `node qa/cloud-relay.cjs https://tameno-relay.sbangkuama.workers.dev` (15 checks, DCABXN) and `node qa/cloud-join.cjs https://tameno-relay.sbangkuama.workers.dev` (TJMBJZ).
+- Relay worker `tameno-relay` deployed version `122eeec2-11c8-46d5-b5f7-01e1d626c1dc` (Phase 6 room/state support). Site worker `tameno` deployed version `8b16b00a-0b28-4cfe-8fe4-7aaeec5146f2` with 2.3.0 docs/config.
+- Pending: dispatch tameno-build release workflow, verify installer hash, publish release assets, update config/README SHA/size, redeploy site.
+
 ## Release 2.2.0 — presenter view and presentation tools (done)
 
 - Tag `v2.2.0` published as **Tameno 2.2.0** with

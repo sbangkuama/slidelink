@@ -12,11 +12,11 @@ Turn a deck you already have into a live, interactive class session on any netwo
 
 ## Download
 
-Windows 10/11 (x64) · v2.2.0 · 80.9 MB
+Windows 10/11 (x64) - v2.3.0 - 81.0 MB
 
-https://github.com/sbangkuama/tameno/releases/latest/download/Tameno-Setup-2.2.0.exe
+https://github.com/sbangkuama/tameno/releases/latest/download/Tameno-Setup-2.3.0.exe
 
-SHA-256 `10D16DF891243A9DE755C95922ADE0889AE5F56433C8D5508566431205785292`
+SHA-256 `PENDING_RELEASE_BUILD`
 
 The installer is not code-signed yet, so SmartScreen may warn: choose **More info** → **Run anyway**.
 
@@ -27,10 +27,7 @@ The installer is not code-signed yet, so SmartScreen may warn: choose **More inf
 
 ## Status
 
-Phase 5: presenter view with speaker notes, next-slide preview, and a timer,
-plus laser pointer, spotlight, pen annotations, zoom, blank screen, and an
-on-slide timer, ship in 2.2.0. Students can still join from any network through
-the Tameno relay, and same-Wi-Fi joining remains available as a fallback.
+Phase 6: new activity types (true/false, ordering, poll, exit ticket) and image-as-question-media, plus quiz mode (sequential or self-paced) with per-question timers, ship in 2.3.0. Presenter view, cloud join, classes/history, and same-Wi-Fi fallback remain available.
 
 ---
 
