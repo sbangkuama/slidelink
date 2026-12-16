@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Documentation — Tameno</title>
+    <title>Documentation â€” Tameno</title>
     <meta
       name="description"
       content="Install Tameno, build your first presentation, run live activities, and export results. The quick guide to everything in the app."
@@ -76,17 +76,16 @@
           <div class="docs-callout">
             <strong>Windows SmartScreen</strong>
             <p>
-              The installer is not code-signed yet, so Windows may show “Windows
-              protected your PC”. Choose <strong>More info</strong> →
+              The installer is not code-signed yet, so Windows may show â€œWindows
+              protected your PCâ€. Choose <strong>More info</strong> â†’
               <strong>Run anyway</strong>. You can verify the file with the
               SHA-256 checksum shown on the download page.
             </p>
             <p>
-              If Edge saves the file as “Unconfirmed ….crdownload”, open
+              If Edge saves the file as â€œUnconfirmed â€¦.crdownloadâ€, open
               Downloads (<kbd>Ctrl</kbd> + <kbd>J</kbd>) and choose
-              <strong>Keep</strong>. A complete installer is 80.9 MB; if the
-              download entry is gone, rename the file to
-              <code>Tameno-Setup-1.1.0.exe</code> and run it.
+              <strong>Keep</strong>. The download page shows the current version,
+              size, and checksum.
             </p>
           </div>
           <p>
@@ -126,74 +125,76 @@
           </p>
         </section>
 
-        <section id="activities">
+                <section id="activities">
           <h2>Add activities</h2>
           <p>
-            Activities are slides that students answer from their own devices.
-            Insert one from the activity menu, then fill in the question, the
-            options, and the settings.
+            Activities turn a slide into something students answer. Each activity
+            slide holds one activity. Insert one from the activity menu, then fill
+            in the question, the options, and the correct answer.
           </p>
-
-          <div class="docs-table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>Activity</th>
-                  <th>Best for</th>
-                  <th>Options</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td data-label="Activity">Multiple choice</td>
-                  <td data-label="Best for">Quick checks and quizzes</td>
-                  <td data-label="Options">2-6 options, optional correct answer, points</td>
-                </tr>
-                <tr>
-                  <td data-label="Activity">True / false</td>
-                  <td data-label="Best for">Fast comprehension checks</td>
-                  <td data-label="Options">True or False, correct answer, points</td>
-                </tr>
-                <tr>
-                  <td data-label="Activity">Ordering</td>
-                  <td data-label="Best for">Steps, sequences, timelines</td>
-                  <td data-label="Options">Items in the correct order; students arrange them</td>
-                </tr>
-                <tr>
-                  <td data-label="Activity">Poll</td>
-                  <td data-label="Best for">Opinions and quick votes</td>
-                  <td data-label="Options">Options with no right answer (ungraded)</td>
-                </tr>
-                <tr>
-                  <td data-label="Activity">Word cloud</td>
-                  <td data-label="Best for">One-word ideas and themes</td>
-                  <td data-label="Options">Prompt, duplicate handling</td>
-                </tr>
-                <tr>
-                  <td data-label="Activity">Short answer</td>
-                  <td data-label="Best for">Reflections and explanations</td>
-                  <td data-label="Options">Prompt, response length, points</td>
-                </tr>
-                <tr>
-                  <td data-label="Activity">Exit ticket</td>
-                  <td data-label="Best for">End-of-lesson check-ins</td>
-                  <td data-label="Options">Open response (ungraded)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
+          <table class="docs-table">
+            <thead>
+              <tr>
+                <th>Activity</th>
+                <th>What students do</th>
+                <th>Good for</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Activity">Multiple choice</td>
+                <td data-label="What students do">Pick one or more options.</td>
+                <td data-label="Good for">Checks, polls, review.</td>
+              </tr>
+              <tr>
+                <td data-label="Activity">True / false</td>
+                <td data-label="What students do">Choose True or False.</td>
+                <td data-label="Good for">Quick checks.</td>
+              </tr>
+              <tr>
+                <td data-label="Activity">Ordering</td>
+                <td data-label="What students do">Arrange items in the right order.</td>
+                <td data-label="Good for">Steps, sequences, timelines.</td>
+              </tr>
+              <tr>
+                <td data-label="Activity">Poll</td>
+                <td data-label="What students do">Pick an option (no right answer).</td>
+                <td data-label="Good for">Opinions, pulse checks.</td>
+              </tr>
+              <tr>
+                <td data-label="Activity">Word cloud</td>
+                <td data-label="What students do">Send a word or short phrase.</td>
+                <td data-label="Good for">Warm-ups, brainstorming.</td>
+              </tr>
+              <tr>
+                <td data-label="Activity">Short answer</td>
+                <td data-label="What students do">Write a short response.</td>
+                <td data-label="Good for">Reflection, explanations.</td>
+              </tr>
+              <tr>
+                <td data-label="Activity">Exit ticket</td>
+                <td data-label="What students do">Leave a quick end-of-class response.</td>
+                <td data-label="Good for">Wrap-up, checks for understanding.</td>
+              </tr>
+            </tbody>
+          </table>
           <p>
-            You can add an optional image to a question and set a per-question
-            timer. In quiz mode, questions run one at a time (sequential) or
-            students can answer at their own pace (self-paced). Every answer
-            earns points: correct answers earn 100, wrong answers earn 40, and
-            ungraded responses earn 50. Correct streaks add a +10 bonus per
-            answer (up to +50), and badges mark milestones. Turn on team mode in
-            the Leaders tab to combine scores into four teams. The leaderboard
-            stays hidden from students until you reveal it, and is shown
-            automatically when the session ends.
+            A question can include an image. In quiz mode you can set a per-question
+            timer and move through questions in sequence (or let students work at
+            their own pace, depending on the mode).
           </p>
+          <h3>AI assistant (optional)</h3>
+          <p>
+            With your own OpenAI-compatible API key, Tameno can generate a question
+            from the current slide's text, suggest distractors, or summarize open
+            responses. Open <strong>AI</strong> in the editor to configure it.
+          </p>
+          <ul>
+            <li><strong>Bring your own key.</strong> The key stays on the teacher machine and is only used when you trigger an AI action.</li>
+            <li><strong>Hard cost cap &amp; offline switch.</strong> Set a USD cap and turn offline mode on to prevent any AI calls.</li>
+            <li><strong>Hidden when unavailable.</strong> If AI is off, offline, missing a key, or over cap, the AI controls hide and the lesson runs normally.</li>
+          </ul>
+          <p>See the <a href="/manual/Tameno-User-Manual.pdf">full manual</a> for details.</p>
         </section>
 
         <section id="present">
@@ -258,7 +259,7 @@
               </tr>
               <tr>
                 <td><kbd>Z</kbd> Zoom</td>
-                <td>Magnifies the slide to 1.6× or 2.4×. Press <kbd>0</kbd> to reset.</td>
+                <td>Magnifies the slide to 1.6Ã— or 2.4Ã—. Press <kbd>0</kbd> to reset.</td>
               </tr>
               <tr>
                 <td><kbd>B</kbd> Blank</td>
@@ -289,8 +290,8 @@
           <p>
             Students do not install anything and do not create accounts. Start
             the session, show the join link and class code on the big screen,
-            and students open the link on any network — school Wi-Fi, home, or
-            mobile data — then enter the code and their name.
+            and students open the link on any network â€” school Wi-Fi, home, or
+            mobile data â€” then enter the code and their name.
           </p>
           <div class="docs-callout">
             <strong>Same Wi-Fi still works</strong>
@@ -374,8 +375,8 @@
             <div>
               <h3>Presenting</h3>
               <dl>
-                <div><dt><kbd>→</kbd> / <kbd>Space</kbd></dt><dd>Next slide</dd></div>
-                <div><dt><kbd>←</kbd></dt><dd>Previous slide</dd></div>
+                <div><dt><kbd>â†’</kbd> / <kbd>Space</kbd></dt><dd>Next slide</dd></div>
+                <div><dt><kbd>â†</kbd></dt><dd>Previous slide</dd></div>
                 <div><dt><kbd>Home</kbd> / <kbd>End</kbd></dt><dd>First / last slide</dd></div>
                 <div><dt><kbd>F</kbd></dt><dd>Toggle full screen</dd></div>
                 <div><dt><kbd>L</kbd></dt><dd>Show / hide live panel</dd></div>
@@ -453,9 +454,9 @@
     </div>
 
     <footer class="legal-footer docs-footer">
-      © <span id="docs-year">2026</span> Tameno ·
-      <a href="/">Home</a> ·
-      <a href="/privacy/">Privacy</a> ·
+      Â© <span id="docs-year">2026</span> Tameno Â·
+      <a href="/">Home</a> Â·
+      <a href="/privacy/">Privacy</a> Â·
       <a href="/terms/">Terms</a>
     </footer>
 
@@ -464,3 +465,7 @@
     </script>
   </body>
 </html>
+
+
+
+
