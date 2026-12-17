@@ -12,9 +12,9 @@ Turn a deck you already have into a live, interactive class session on any netwo
 
 ## Download
 
-Windows 10/11 (x64) - v2.4.0 - (see latest release)
+Windows 10/11 (x64) - v2.5.0 - (see latest release)
 
-https://github.com/sbangkuama/tameno/releases/latest/download/Tameno-Setup-2.3.0.exe
+https://github.com/sbangkuama/tameno/releases/latest/download/Tameno-Setup-2.5.0.exe
 
 SHA-256: see the latest GitHub release asset.
 
